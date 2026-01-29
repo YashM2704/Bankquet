@@ -1,0 +1,16 @@
+[2026-01-28 15:02:32.234] DEBUG: New listener registered for: booking:status_changed {"service":"Bankquet"}
+[2026-01-28 15:02:32.236] DEBUG: New listener registered for: booking:created {"service":"Bankquet"}
+[2026-01-28 15:02:32.237] DEBUG: New listener registered for: payment:completed {"service":"Bankquet"}
+[2026-01-28 15:02:32.237] DEBUG: New listener registered for: payment:failed {"service":"Bankquet"}
+[2026-01-28 15:02:32.238] DEBUG: New listener registered for: booking:final_approved {"service":"Bankquet"}
+[2026-01-28 15:02:32.238] DEBUG: New listener registered for: booking:cancelled {"service":"Bankquet"}
+[2026-01-28 15:02:32.238] DEBUG: New listener registered for: user:registered {"service":"Bankquet"}
+[2026-01-28 15:02:32.239] INFO: Event handlers registered successfully {"service":"Bankquet"}
+[2026-01-28 15:03:18.571] DEBUG: New listener registered for: booking:status_changed {"service":"Bankquet"}
+[2026-01-28 15:03:18.572] DEBUG: New listener registered for: booking:created {"service":"Bankquet"}
+[2026-01-28 15:03:18.573] DEBUG: New listener registered for: payment:completed {"service":"Bankquet"}
+[2026-01-28 15:03:18.573] DEBUG: New listener registered for: payment:failed {"service":"Bankquet"}
+[2026-01-28 15:03:18.573] DEBUG: New listener registered for: booking:final_approved {"service":"Bankquet"}
+[2026-01-28 15:03:18.574] DEBUG: New listener registered for: booking:cancelled {"service":"Bankquet"}
+[2026-01-28 15:03:18.574] DEBUG: New listener registered for: user:registered {"service":"Bankquet"}
+[2026-01-28 15:03:18.574] INFO: Event handlers registered successfully {"service":"Bankquet"}

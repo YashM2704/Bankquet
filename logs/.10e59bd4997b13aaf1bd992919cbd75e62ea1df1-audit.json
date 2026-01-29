@@ -1,0 +1,15 @@
+{
+    "keep": {
+        "days": true,
+        "amount": 30
+    },
+    "auditLog": "D:\\Bankquet\\logs\\.10e59bd4997b13aaf1bd992919cbd75e62ea1df1-audit.json",
+    "files": [
+        {
+            "date": 1769592752016,
+            "name": "D:\\Bankquet\\logs\\rejections-2026-01-28.log",
+            "hash": "f88399f33a7b99e623d0c6af1c1732708beaef56b08f942f3d43edd6378766b7"
+        }
+    ],
+    "hashType": "sha256"
+}

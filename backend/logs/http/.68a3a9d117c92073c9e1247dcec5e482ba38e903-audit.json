@@ -1,0 +1,20 @@
+{
+    "keep": {
+        "days": true,
+        "amount": 14
+    },
+    "auditLog": "D:\\Bankquet\\backend\\logs\\http\\.68a3a9d117c92073c9e1247dcec5e482ba38e903-audit.json",
+    "files": [
+        {
+            "date": 1769591684704,
+            "name": "D:\\Bankquet\\backend\\logs\\http\\http-2026-01-28.log",
+            "hash": "67534f8c043d2271387c28542c9695bc3ffab406baa4d116101a20b5f723c907"
+        },
+        {
+            "date": 1769625118404,
+            "name": "D:\\Bankquet\\backend\\logs\\http\\http-2026-01-29.log",
+            "hash": "74006c55f5fe346ce90d5535723eb79cde40e6ebfb593a026064a2512eccd125"
+        }
+    ],
+    "hashType": "sha256"
+}
